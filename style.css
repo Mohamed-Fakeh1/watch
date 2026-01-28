@@ -1,0 +1,35 @@
+/* *{
+    margin: 0px;
+    font-family:'Orbitron', sans-serif ;
+    font-size: 40px;
+}
+#clock{
+    width: 300px;
+    height: 20vh;
+    border: solid transparent;
+    text-align: center;
+    margin: auto;
+    background-color: black;
+    color: aqua;
+    padding-top: 45px;
+    box-sizing: border-box;
+    margin-top: 200px;
+    border-radius: 30px;
+    font-weight: bolder;
+    
+} */
+body {
+    background-color: #000000;/*black background*/
+}
+#clock { 
+    font-family: 'Orbitron', sans-serif;
+    background: radial-gradient(ellipse at center,  #0a2e38  0%, #000000 50%);
+    text-shadow: 0 0 20px rgba(10, 175, 230,  1),  0 0 20px rgba(10, 175, 230, 1);
+    color: #daf6ff; /* almost cyan colored*/
+    font-size: 60px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    margin-top: 200px;
+    
+}
